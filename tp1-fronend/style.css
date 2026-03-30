@@ -1,0 +1,48 @@
+/* Estilos Generales */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #f4f4f9; 
+    padding: 20px; 
+}
+h2 { color: #333; text-align: center; }
+
+/* Contenedores */
+.login-container, .table-container { 
+    max-width: 1000px; 
+    margin: 0 auto; 
+    background: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+}
+
+/* Formulario */
+label { display: block; margin-top: 10px; font-weight: bold; }
+input[type="text"], input[type="password"] { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
+button { margin-top: 15px; padding: 10px 15px; cursor: pointer; border: none; border-radius: 4px; background-color: #0056b3; color: white; }
+button:hover { background-color: #004494; }
+
+/* --- GRILLA CON LÍNEAS (Ajuste aquí) --- */
+table { 
+    width: 100%; 
+    border-collapse: collapse; /* Esto hace que las líneas se vean como una sola */
+    margin-top: 20px; 
+}
+
+/* Bordes visibles para celdas y encabezados [cite: 62, 85] */
+th, td { 
+    border: 1px solid #000000; /* Línea negra sólida para definir la grilla */
+    padding: 12px; 
+    text-align: left; 
+}
+
+th { background-color: #f8f9fa; }
+
+/* --- COLORES REQUERIDOS POR EL TP [cite: 98] --- */
+.fila-bloqueada { 
+    background-color: #fd9f8b !important; /* Fondo para usuarios bloqueados */
+}
+
+.fila-activa { 
+    background-color: #cef8c6 !important; /* Fondo para usuarios NO bloqueados */
+}

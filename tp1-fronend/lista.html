@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>UTN - Listado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="table-container">
+        <h2>Listado de Usuarios</h2>
+        <div class="search-container">
+            <input type="text" id="inputBusqueda" placeholder="Buscar por usuario...">
+            <button id="btnBuscar">Buscar</button>
+            <button id="btnVerTodos">Ver Todos</button>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Id</th><th>Usuario</th><th>Bloqueado</th><th>Apellido</th><th>Nombre</th><th>Bloquear</th><th>Desbloquear</th>
+                </tr>
+            </thead>
+            <tbody id="tablaCuerpo"></tbody>
+        </table>
+    </div>
+    <script src="lista.js"></script>
+</body>
+</html>
